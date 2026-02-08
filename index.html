@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bam Lahri Canteen & Tea Center</title>
+    <script src="https://kit.fontawesome.com/your-icon-code.js" crossorigin="anonymous"></script>
+    <style>
+        :root {
+            --navy: #002366;
+            --gold: #FFD700;
+            --white: #ffffff;
+        }
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; background: #f4f4f4; }
+        
+        /* Header Design */
+        header {
+            background: var(--navy);
+            color: var(--gold);
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky; top: 0; z-index: 1000;
+        }
+        .shop-name { font-size: 1.5rem; font-weight: bold; }
+        .nav-icons { display: flex; gap: 20px; font-size: 1.2rem; }
+
+        /* Product Grid (2-Column Mobile Layout) */
+        .product-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr; /* Two rows layout */
+            gap: 15px;
+            padding: 15px;
+        }
+        .product-card {
+            background: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: relative;
+        }
+        .product-img { width: 100%; aspect-ratio: 1/1; background: #eee; }
+        .product-info { padding: 10px; }
+        .product-name { font-size: 0.9rem; font-weight: 600; color: var(--navy); }
+        .price { color: #333; font-weight: bold; margin: 5px 0; }
+        
+        /* Gold Buttons */
+        .add-btn {
+            background: var(--gold);
+            color: var(--navy);
+            border: none;
+            width: 100%;
+            padding: 8px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .fav-icon { position: absolute; top: 10px; right: 10px; color: var(--navy); }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="shop-name">Bam Lahri Canteen</div>
+    <div class="nav-icons">
+        <span>❤️</span> <span>🛒</span> <span>👤</span> </div>
+</header>
+
+<div style="padding: 10px; background: var(--navy); color: white;">
+    <small>Sort by: Popularity | Price: Low to High</small>
+</div>
+
+<div class="product-grid">
+    <div class="product-card">
+        <span class="fav-icon">♡</span>
+        <div class="product-img"></div>
+        <div class="product-info">
+            <div class="product-name">DM Boots (High Ankle)</div>
+            <div class="price">₹1,850</div>
+            <select style="width:100%; margin-bottom: 5px;">
+                <option>Size 7</option><option>Size 8</option><option>Size 9</option>
+            </select>
+            <button class="add-btn">ADD TO CART</button>
+        </div>
+    </div>
+
+    <div class="product-card">
+        <span class="fav-icon">♡</span>
+        <div class="product-img"></div>
+        <div class="product-info">
+            <div class="product-name">Chai + Samosa Combo</div>
+            <div class="price">₹45</div>
+            <button class="add-btn">ADD TO CART</button>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
